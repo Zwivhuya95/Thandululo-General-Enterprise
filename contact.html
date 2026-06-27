@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Thandululo General Enterprise</title>
+  <link rel="icon" href="images/Logo.jpg" type="image/jpg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Thandululo General Enterprise">
+        <img src="images/Logo.jpg" alt="Thandululo logo" />
+        <div>
+          <div class="name">Thandululo General Enterprise</div>
+          <div class="tag">Steel Work & General Construction</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" data-nav href="index.html#home">Home</a>
+        <a class="nav-link" data-nav href="about.html#about">About</a>
+        <a class="nav-link" data-nav href="service.html#service">Service</a>
+        <a class="nav-link" data-nav href="project.html#projects">Project</a>
+        <a class="nav-link active" data-nav href="contact.html#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="contact.html#contact" data-nav>
+          Get a Quote <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <button class="hamburger" type="button" aria-label="Open menu" data-hamburger>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 7H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M4 12H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="container mobile-panel" data-mobile-panel>
+      <nav class="mobile-links" aria-label="Mobile navigation">
+        <a class="nav-link" data-nav href="index.html#home">Home</a>
+        <a class="nav-link" data-nav href="about.html#about">About</a>
+        <a class="nav-link" data-nav href="service.html#service">Service</a>
+        <a class="nav-link" data-nav href="project.html#projects">Project</a>
+        <a class="nav-link" data-nav href="contact.html#contact">Contact</a>
+        <a class="btn btn-primary" style="width:fit-content" href="contact.html#contact" data-nav>Get a Quote →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="contact" data-section>
+      <div class="container">
+        <h2 class="section-title reveal">Contact us</h2>
+        <p class="section-sub reveal">Send your request and we’ll respond as soon as possible.</p>
+
+        <div class="grid-2" style="margin-top:22px; align-items:start;">
+          <div class="form reveal">
+            <form id="contactForm">
+              <div class="field-row">
+                <div>
+                  <label class="label" for="name">Full Name</label>
+                  <input class="input" id="name" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div>
+                  <label class="label" for="phone">Phone</label>
+                  <input class="input" id="phone" name="phone" type="tel" placeholder="079 ..." required />
+                </div>
+              </div>
+
+              <label class="label" for="email">Email (optional)</label>
+              <input class="input" id="email" name="email" type="email" placeholder="you@example.com" />
+
+              <label class="label" for="message">Project Details</label>
+              <textarea class="input" id="message" name="message" placeholder="Tell us about the steel work / construction you need" required></textarea>
+
+              <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:14px; align-items:center;">
+                <button class="btn btn-primary" type="submit" style="border-radius:14px;">
+                  Submit Request <span aria-hidden="true">→</span>
+                </button>
+                <span id="formStatus" style="color:var(--muted); font-weight:650; font-size:13px;"></span>
+              </div>
+
+              <p style="margin:14px 0 0; color:var(--muted); line-height:1.7; font-size:13px;">
+                Prefer direct contact? Email: <b>Thandululogeneral@gmail.com</b> • Phone: <b>079 256 2534</b>
+              </p>
+            </form>
+          </div>
+
+          <div>
+            <div class="card reveal" style="padding:22px;">
+              <h3 style="margin:0 0 10px; letter-spacing:-.02em;">Direct contact</h3>
+              <p style="margin:0; color:var(--muted); line-height:1.9;">
+                <b>Email:</b> <a href="mailto:Thandululogeneral@gmail.com" style="text-decoration:underline;">Thandululogeneral@gmail.com</a><br/>
+                <b>Phone:</b> <a href="tel:0792562534" style="text-decoration:underline;">079 256 2534</a>
+              </p>
+              <div style="display:grid; grid-template-columns:1fr; gap:12px; margin-top:16px;">
+                <a class="btn btn-light" href="project.html#projects" data-nav style="justify-content:center;">
+                  View Gallery
+                </a>
+                <a class="btn btn-primary" href="service.html#service" data-nav style="justify-content:center;">
+                  See Services →
+                </a>
+              </div>
+            </div>
+
+            <div class="card reveal" style="padding:22px; margin-top:18px; overflow:hidden;">
+              <h3 style="margin:0 0 10px; letter-spacing:-.02em;">Steel work done right</h3>
+              <p style="margin:0; color:var(--muted); line-height:1.8;">
+                We focus on quality fabrication and professional construction support.
+              </p>
+              <div style="margin-top:16px; border-radius:18px; overflow:hidden; border:1px solid rgba(11,42,91,.12);">
+                <img src="images/IMG-20260402-WA0047.jpg" alt="Steel construction" style="width:100%; height:240px; object-fit:cover;" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <b>Thandululo General Enterprise</b>
+        <div class="small">Steel Work & General Construction</div>
+      </div>
+      <div class="small">
+        Email: <a href="mailto:Thandululogeneral@gmail.com" style="text-decoration:underline;">Thandululogeneral@gmail.com</a> • 
+        Phone: <a href="tel:0792562534" style="text-decoration:underline;">079 256 2534</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple client-side form handling (no backend): opens mail client with form details.
+    const form = document.getElementById('contactForm');
+    const statusEl = document.getElementById('formStatus');
+
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const subject = encodeURIComponent('Quote Request - Thandululo General Enterprise');
+      const body = encodeURIComponent(
+        `Name: ${name}\nPhone: ${phone}\nEmail: ${email || '-'}\n\nProject Details:\n${message}\n`
+      );
+
+      statusEl.textContent = 'Opening your email client...';
+      window.location.href = `mailto:Thandululogeneral@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

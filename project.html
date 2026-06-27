@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Thandululo General Enterprise</title>
+  <link rel="icon" href="images/Logo.jpg" type="image/jpg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Thandululo General Enterprise">
+        <img src="images/Logo.jpg" alt="Thandululo logo" />
+        <div>
+          <div class="name">Thandululo General Enterprise</div>
+          <div class="tag">Steel Work & General Construction</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" data-nav href="index.html#home">Home</a>
+        <a class="nav-link" data-nav href="about.html#about">About</a>
+        <a class="nav-link" data-nav href="service.html#service">Service</a>
+        <a class="nav-link active" data-nav href="project.html#projects">Project</a>
+        <a class="nav-link" data-nav href="contact.html#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="contact.html#contact" data-nav>
+          Get a Quote <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <button class="hamburger" type="button" aria-label="Open menu" data-hamburger>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 7H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M4 12H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="container mobile-panel" data-mobile-panel>
+      <nav class="mobile-links" aria-label="Mobile navigation">
+        <a class="nav-link" data-nav href="index.html#home">Home</a>
+        <a class="nav-link" data-nav href="about.html#about">About</a>
+        <a class="nav-link" data-nav href="service.html#service">Service</a>
+        <a class="nav-link" data-nav href="project.html#projects">Project</a>
+        <a class="nav-link" data-nav href="contact.html#contact">Contact</a>
+        <a class="btn btn-primary" style="width:fit-content" href="contact.html#contact" data-nav>Get a Quote →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="projects" data-section>
+      <div class="container">
+        <h2 class="section-title reveal">Gallery of projects</h2>
+        <p class="section-sub reveal">All images in the gallery page are taken from your /images folder.</p>
+
+        <div class="gallery-grid" style="margin-top:22px" id="galleryGrid"></div>
+
+        <div class="card reveal" style="margin-top:22px; padding:22px;">
+          <div class="grid-2" style="align-items:center;">
+            <div>
+              <h3 style="margin:0 0 8px; font-size:20px; letter-spacing:-.02em;">Want something similar?</h3>
+              <p style="margin:0; color:var(--muted); line-height:1.8;">
+                Send us your requirements and we’ll recommend the best steel work approach.
+              </p>
+              <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:14px;">
+                <a class="btn btn-primary" href="contact.html#contact" data-nav>Contact Us →</a>
+                <a class="btn btn-light" href="service.html#service" data-nav>Services</a>
+              </div>
+            </div>
+            <div style="border-radius:18px; overflow:hidden; border:1px solid rgba(11,42,91,.12); box-shadow:0 16px 40px rgba(2,6,23,.08);">
+              <img src="images/IMG-20260402-WA0046.jpg" alt="Project preview" style="height:100%; width:100%; object-fit:cover;" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <b>Thandululo General Enterprise</b>
+        <div class="small">Steel Work & General Construction</div>
+      </div>
+      <div class="small">
+        Email: <a href="mailto:Thandululogeneral@gmail.com" style="text-decoration:underline;">Thandululogeneral@gmail.com</a> • 
+        Phone: <a href="tel:0792562534" style="text-decoration:underline;">079 256 2534</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Build gallery using all images in /images folder (excluding Logo.jpg)
+    // Manual list created from the existing file names.
+    const images = [
+      "images/IMG-20260402-WA0042.jpg",
+      "images/IMG-20260402-WA0043.jpg",
+      "images/IMG-20260402-WA0044.jpg",
+      "images/IMG-20260402-WA0046.jpg",
+      "images/IMG-20260402-WA0047.jpg",
+      "images/IMG-20260402-WA0048.jpg",
+      "images/IMG-20260402-WA0049.jpg",
+      "images/IMG-20260402-WA0050.jpg",
+      "images/IMG-20260402-WA0051.jpg",
+      "images/IMG-20260402-WA0052.jpg",
+      "images/IMG-20260402-WA0053.jpg",
+      "images/IMG-20260402-WA0054.jpg",
+      "images/IMG-20260402-WA0055.jpg",
+      "images/IMG-20260402-WA0056.jpg",
+      "images/IMG-20260402-WA0057.jpg",
+      "images/IMG-20260402-WA0058.jpg",
+      "images/IMG-20260402-WA0060.jpg",
+      "images/IMG-20260402-WA0061.jpg",
+      "images/IMG-20260402-WA0063.jpg",
+      "images/IMG-20260402-WA0064.jpg",
+      "images/IMG-20260402-WA0065.jpg",
+      "images/IMG-20260402-WA0066.jpg",
+      "images/IMG-20260402-WA0067.jpg",
+      "images/IMG-20260402-WA0068.jpg",
+      "images/IMG-20260402-WA0070.jpg",
+      "images/IMG-20260402-WA0071.jpg",
+      "images/IMG-20260402-WA0072.jpg",
+      "images/IMG-20260402-WA0073.jpg",
+      "images/IMG-20260402-WA0074.jpg",
+      "images/IMG-20260402-WA0075.jpg",
+      "images/IMG-20260402-WA0076.jpg",
+      "images/IMG-20260402-WA0077.jpg",
+      "images/IMG-20260402-WA0078.jpg",
+      "images/IMG-20260402-WA0080.jpg",
+      "images/IMG-20260402-WA0081.jpg",
+      "images/IMG-20260402-WA0082.jpg",
+      "images/IMG-20260402-WA0083.jpg",
+      "images/IMG-20260402-WA0084.jpg",
+      "images/IMG-20260402-WA0085.jpg",
+      "images/IMG-20260402-WA0086.jpg",
+      "images/IMG-20260402-WA0087.jpg",
+      "images/IMG-20260402-WA0088.jpg",
+      "images/IMG-20260402-WA0089.jpg",
+      "images/IMG-20260402-WA0090.jpg",
+      "images/IMG-20260402-WA0091.jpg",
+      "images/IMG-20260402-WA0092.jpg",
+      "images/IMG-20260402-WA0093.jpg",
+      "images/IMG-20260402-WA0094.jpg",
+      "images/IMG-20260402-WA0095.jpg",
+      "images/IMG-20260402-WA0096.jpg",
+      "images/IMG-20260402-WA0097.jpg",
+      "images/IMG-20260402-WA0098.jpg",
+      "images/IMG-20260402-WA0100.jpg",
+      "images/IMG-20260402-WA0101.jpg",
+      "images/IMG-20260402-WA0102.jpg",
+      "images/IMG-20260402-WA0104.jpg"
+    ];
+
+    const grid = document.getElementById('galleryGrid');
+    const fragment = document.createDocumentFragment();
+
+    images.forEach((src, idx) => {
+      const item = document.createElement('div');
+      item.className = 'g-item' + (idx % 7 === 0 ? ' wide' : '');
+
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = 'Project image ' + (idx + 1);
+
+      const cap = document.createElement('div');
+      cap.className = 'g-caption';
+      cap.innerHTML = `<div class="title">Project ${idx + 1}</div><div class="sub">Steel work & construction</div>`;
+
+      item.appendChild(img);
+      item.appendChild(cap);
+      fragment.appendChild(item);
+    });
+
+    grid.appendChild(fragment);
+
+    // Reveal animation for gallery items
+    const revealEls = Array.from(document.querySelectorAll('.g-item'));
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if(e.isIntersecting){
+          e.target.style.opacity = 1;
+        }
+      });
+    }, {threshold: 0.2});
+
+    revealEls.forEach(el => { el.style.opacity = 0; el.style.transition = 'opacity .7s ease'; obs.observe(el); });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
